@@ -1,0 +1,30 @@
+{
+  "name": "prime-spiral",
+  "version": "1.0.0",
+  "description": "Prime spiral made with P5.js",
+  "main": "sketch.js",
+  "scripts": {
+    "start": "live-server",
+    "dev": "watchify sketch.js -p esmify -o index.js",
+    "build": "browserify sketch.js -p esmify -o index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/THEMahdouch/prime-spiral.git"
+  },
+  "keywords": [],
+  "author": "THEMahdouch",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/THEMahdouch/prime-spiral/issues"
+  },
+  "homepage": "https://github.com/THEMahdouch/prime-spiral#readme",
+  "dependencies": {
+    "browserify": "^16.5.1",
+    "eslint": "^6.8.0",
+    "watchify": "^3.11.1"
+  },
+  "devDependencies": {
+    "esmify": "^2.1.1"
+  }
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SOCIORDI — Donnez une seconde vie à votre ordinateur. Réduisez la fracture numérique.">
+    <title>SOCIORDI — Donnez. Recyclez. Transformez.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header" id="top">
+        <div class="header-inner container">
+            <a href="#top" class="logo" aria-label="SOCIORDI — Accueil">
+                <span class="logo-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2" />
+                        <path d="M10 26h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M16 8V5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" />
+                        <circle cx="24" cy="6" r="3" fill="#22C55E" opacity="0.8" />
+                        <path d="M8 14h4M8 18h6" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                </span>
+                <span class="logo-text">SOCIORDI</span>
+            </a>
+
+            <div class="header-progress">
+                <p class="progress-label">Objectif : <strong id="goal-value">150</strong> ordinateurs</p>
+                <div class="progress-track" id="progress-track" role="progressbar" aria-valuenow="0" aria-valuemin="0"
+                    aria-valuemax="100" aria-label="Progression vers l'objectif">
+                    <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                </div>
+                <p class="progress-meta"><span id="collected-value">42</span> / <span id="goal-value-meta">150</span>
+                    collectés</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== HERO ========== -->
+        <section class="hero reveal" aria-labelledby="hero-title">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="hero-blob hero-blob--green"></div>
+                <div class="hero-blob hero-blob--blue"></div>
+            </div>
+            <div class="container hero-content">
+                <h1 id="hero-title" class="hero-title">
+                    La mobilisation continue pour la <span class="text-green">collecte 2026</span> d'ordinateurs de
+                    seconde vie.
+                </h1>
+                <p class="hero-subtitle">
+                    Un ordinateur donné, un avenir connecté.
+
+                </p>
+                <a href="#don-form" class="btn btn-primary hero-cta">Je fais un don</a>
+            </div>
+        </section>
+
+        <!-- ========== LIVE COUNTERS ========== -->
+        <section class="counters section reveal" aria-labelledby="counters-title">
+            <div class="container">
+                <h2 id="counters-title" class="section-title visually-hidden">Nos résultats</h2>
+                <div class="counters-grid">
+                    <article class="counter-card">
+                        <span class="counter-value" id="counter-collected" data-target="42">0</span>
+                        <span class="counter-label">ordinateurs collectés</span>
+                    </article>
+                    <article class="counter-card">
+                        <span class="counter-value" id="counter-reconditioned" data-target="17">0</span>
+                        <span class="counter-label">déjà reconditionnés</span>
+                    </article>
+                    <article class="counter-card">
+                        <span class="counter-value" id="counter-helped" data-target="63">0</span>
+                        <span class="counter-label">bénéficiaires aidés</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== C'EST QUOI SOCIORDI ========== -->
+        <section class="about section reveal" id="about" aria-labelledby="about-title">
+            <div class="container about-inner">
+                <h2 id="about-title" class="section-title">C'est quoi SOCIORDI</h2>
+                <div class="about-content">
+                    <p>
+                        <strong>SOCIORDI</strong> (l'Ordinateur Solidaire) est un projet d'économie sociale et solidaire
+                        lancé par l'Association Pensée Nationale Libre à Mahdia. Son objectif principal est de
+                        collecter, réparer, reconditionner et redistribuer des ordinateurs usagés afin de lutter contre
+                        la fracture numérique tout en réduisant les déchets électroniques.
+                    </p>
+                    <p>Les principales activités de Sociordi sont :</p>
+                    <ul class="about-list">
+                        <li>La récupération d'ordinateurs et d'équipements informatiques auprès de particuliers,
+                            entreprises et collectivités.</li>
+                        <li>Le reconditionnement des équipements par des bénévoles.</li>
+                        <li>La redistribution à faible coût ou à vocation sociale à des personnes ou structures ayant un
+                            accès limité aux technologies.</li>
+                        <li>L'organisation d'ateliers de réparation participatifs (« Repair Week-end »), de formations
+                            informatiques et d'initiations aux nouvelles technologies.</li>
+                    </ul>
+                    <p class="about-quote">
+                        Le projet repose sur le principe : <em>« Réutiliser avant de recycler »</em>, combinant ainsi un
+                        impact social et environnemental.
+                    </p>
+                    <p class="about-note">
+                        À noter que l'Association Pensée Nationale Libre a été fondée à Mahdia en 2011 et œuvre dans les
+                        domaines de la citoyenneté, de la culture, de la gouvernance locale et de l'engagement des
+                        jeunes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DONATION FORM ========== -->
+        <section class="form-section section reveal" id="don-form" aria-labelledby="form-title">
+            <div class="container">
+                <h2 id="form-title" class="section-title">Faites un don d'ordinateur</h2>
+                <p class="section-lead">Remplissez vos coordonnées ci-dessous — un email nous sera envoyé et nous vous
+                    recontacterons rapidement.</p>
+
+                <div class="alert alert-error" id="error-panel" role="alert" hidden>
+                    Une erreur s'est produite. Vérifiez vos informations (téléphone : 8 chiffres) et réessayez.
+                </div>
+
+                <div class="success-panel" id="success-panel" role="status" hidden>
+                    <p class="success-title">✉️ Votre email est prêt !</p>
+                    <p class="success-text">Vérifiez votre messagerie et envoyez l'email pour finaliser votre demande.
+                    </p>
+                </div>
+
+                <form class="don-form" id="don-form-el" novalidate>
+                    <fieldset class="form-group">
+                        <legend class="form-label">Vous êtes</legend>
+                        <div class="type-toggle">
+                            <label class="type-option">
+                                <input type="radio" name="type" value="particulier" required checked>
+                                <span>Particulier</span>
+                            </label>
+                            <label class="type-option">
+                                <input type="radio" name="type" value="entreprise" required>
+                                <span>Entreprise</span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label class="form-label" for="name">Nom et prénom</label>
+                        <input type="text" id="name" name="name" class="form-input" required maxlength="100"
+                            autocomplete="name" placeholder="Votre nom complet">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required pattern="[0-9]{8}"
+                            maxlength="8" inputmode="numeric" autocomplete="tel" placeholder="12345678">
+                        <span class="form-hint" id="phone-hint">8 chiffres requis</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit" id="submit-btn">✉️ Envoyer par email</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ========== WHY DONATE ========== -->
+        <section class="why section reveal" aria-labelledby="why-title">
+            <div class="container">
+                <h2 id="why-title" class="section-title">Pourquoi donner ?</h2>
+                <div class="why-grid">
+                    <article class="why-card">
+                        <span class="why-icon" aria-hidden="true">♻️</span>
+                        <h3 class="why-card-title">Réduire les déchets électroniques</h3>
+                        <p class="why-card-text">Chaque appareil réutilisé évite des déchets toxiques en décharge.</p>
+                    </article>
+                    <article class="why-card">
+                        <span class="why-icon" aria-hidden="true">💻</span>
+                        <h3 class="why-card-title">Aider des étudiants et des familles</h3>
+                        <p class="why-card-text">Votre ordinateur peut changer la vie de quelqu'un qui n'en a pas.</p>
+                    </article>
+                    <article class="why-card">
+                        <span class="why-icon" aria-hidden="true">🌍</span>
+                        <h3 class="why-card-title">Agir concrètement pour l'avenir</h3>
+                        <p class="why-card-text">Un geste simple pour la planète et l'accès au numérique pour tous.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== QUI A DÉJÀ DONNÉ ========== -->
+        <section class="donors section" id="donors" aria-labelledby="donors-title">
+            <div class="container">
+                <h2 id="donors-title" class="section-title">Qui a déjà donné ?</h2>
+                <p class="section-lead">Merci à celles et ceux qui nous font confiance.</p>
+                <ul class="donors-list" id="donors-list"></ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-tagline">SOCIORDI — Donnez. Recyclez. Transformez.</p>
+            <div class="footer-divider"></div>
+            <p class="footer-association">Projet de l'association <a href="https://www.facebook.com/share/1Kjj8wwHjZ/" target="_blank" rel="noopener noreferrer"><strong>Pensée Nationale Libre</strong></a> — Mahdia (Tunisie)</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
