@@ -13,7 +13,7 @@ window.SOCIORDI_CONFIG = {
 
     // Donateurs : ajoutez ou supprimez des entrées ici
     donors: [
-        { name: 'Association Pensée Nationale Libre', url: 'https://www.pnl.tn' },
+        { name: 'Association Pensée Nationale Libre', url: 'https://www.pnlmahdia.tn' },
         { name: 'Vitalait', url: 'https://www.vitalait.net/tun/fr' },
         { name: 'Unicef', url: 'https://www.unicef.org/tunisia/' },
         { name: 'Oralys', url: 'https://oralys.tn/' }
